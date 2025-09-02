@@ -1,0 +1,122 @@
+{
+  "header": {
+    "title": "Farm2Market",
+    "description": "Welcome to the Farm2Market application."
+  },
+  "form": {
+    "postCrop": "Post Your Crop for Sale",
+    "selectPostType": "Select Your Post Type *",
+    "postForSell": "Post item for Sell",
+    "postForRent": "Post item for Rent",
+    "postForInquiry": "Post item for Inquiry",
+    "category": "Category *",
+    "title": "Title *",
+    "description": "Description *",
+    "quantity": "Items in 1 lot*",
+    "quantityType": "Quantity Type *",
+    "price": "Expected Price per*",
+    "priceType": "Price Type *",
+    "availableFrom": "Available From *",
+    "mobileNo": "Mobile No. *",
+    "address": "Enter Address *",
+    "state": "Select State *",
+    "district": "Select District *",
+    "subDistrict": "Select Sub District",
+    "village": "Select Village",
+    "image": "Image",
+    "addCropButton": "Add Crop"
+  },
+  "messages": {
+    "loginRequired": "Please login first",
+    "cropAddedSuccess": "Crop added successfully!",
+    "cropAddFailed": "Failed to add crop",
+    "unauthorized": "Unauthorized. Please log in again.",
+    "errorOccurred": "Error occurred. Please try again."
+  },
+  "navigation": {
+    "myListings": "My Listings",
+    "cropInfo": "Crop Information",
+    "aboutUs": "About Us",
+    "logout": "Logout",
+    "home": "Home",
+    "add": "Add",
+    "profile": "Profile"
+  },
+  "aboutUs": {
+    "welcome": "Welcome to Farm2Market",
+    "empowering": "Empowering farmers and merchants with a transparent, secure, and efficient marketplace.",
+    "missionTitle": "Our Mission",
+    "missionDesc": "We aim to revolutionize agricultural commerce by eliminating middlemen and enabling direct farmer-to-buyer transactions. Our platform ensures fair pricing, quality assurance, and builds a sustainable future for agriculture.",
+    "whyChoose": "Why Choose Farm2Market?",
+    "features": {
+      "profile": "Easy Profile Management",
+      "profileDesc": "Simple account creation and intuitive profile management for farmers and merchants",
+      "quality": "Quality Verification",
+      "qualityDesc": "Advanced AI-powered quality checking system for crop verification",
+      "secure": "Secure Transactions",
+      "secureDesc": "Safe and quick payment gateway ensuring protected transactions",
+      "market": "Market Access",
+      "marketDesc": "Direct connection to merchants and local markets for better prices"
+    },
+    "joinUs": "Join Us Today!",
+    "cta": "Take control of your agricultural business and be part of building a sustainable future for farming.",
+    "getStarted": "Get Started"
+  },
+  "dashboard": {
+    "welcome": "Welcome back, Farmer!",
+    "myListings": {
+      "title": "My Listings",
+      "desc": "View and manage your crop listings for sale",
+      "active": "12 Active Listings",
+      "addNew": "Add New Crops",
+      "searchPlaceholder": "Search listings...",
+      "categories": {
+        "all": "All",
+        "vegetable": "Vegetable",
+        "fruit": "Fruit",
+        "grain": "Grain",
+        "herb": "Herb"
+      },
+      "sortBy": "Sort by",
+      "price": "Price",
+      "date": "Date",
+      "loading": "Loading listings...",
+      "noListings": "No listings found.",
+      "quantity": "Quantity: ",
+      "category": "Category: ",
+      "location": "Location: ",
+      "availableFrom": "Available From: ",
+      "edit": "Edit",
+      "delete": "Delete"
+    },
+    "cropInfo": {
+      "title": "Crop Information",
+      "desc": "Discover detailed information on various crops",
+      "varieties": "50+ Crop Varieties"
+    },
+    "aboutUs": {
+      "title": "About Us",
+      "desc": "Learn more about our mission and team",
+      "since": "Since 2023"
+    },
+    "explore": "Explore"
+  },
+  "login": {
+    "welcome": "Welcome Back!",
+    "signInToAccount": "Please sign in to your account",
+    "emailPlaceholder": "Email address",
+    "passwordPlaceholder": "Password",
+    "signIn": "Sign in",
+    "signingIn": "Signing in...",
+    "success": "Successfully logged in!",
+    "failed": "Login failed",
+    "error": "An error occurred during login",
+    "connectionError": "Connection error. Please try again.",
+    "fillAllFields": "Please fill in all fields",
+    "validEmail": "Please enter a valid email",
+    "emailRequired": "Email is required",
+    "passwordRequired": "Password is required",
+    "noAccount": "Don't have an account?",
+    "signUpHere": "Sign up here"
+  }
+}
